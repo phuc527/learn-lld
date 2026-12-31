@@ -1,0 +1,71 @@
+.panel,
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.panel {
+  min-width: 0;
+  padding: 16px;
+  background: var(--surface);
+  border-radius: 8px;
+}
+
+.player {
+  gap: 16px;
+}
+
+.list .row {
+  flex-wrap: nowrap;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.list small {
+  display: block;
+  font-weight: 400;
+}
+
+.name {
+  flex: 1;
+  min-width: 0;
+  padding: 4px 8px;
+  text-align: left;
+  border-color: transparent;
+}
+
+.name[aria-current] {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Đủ rộng cho cả hai chữ, để các nút bên cạnh không nhảy chỗ. */
+.play {
+  min-width: 112px;
+}
+
+[aria-pressed="true"] {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+[aria-pressed="true"]::before {
+  content: "✓ " / "";
+}
+
+.seek {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.seek input {
+  accent-color: var(--accent);
+}
+
+.notice {
+  margin-bottom: 16px;
+}
