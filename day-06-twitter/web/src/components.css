@@ -1,0 +1,160 @@
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.viewer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.layout,
+.column {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-content: start;
+}
+
+@media (min-width: 720px) {
+  .layout {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.panel,
+dialog form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+.panel {
+  padding: 16px;
+  background: var(--surface);
+  border-radius: 8px;
+}
+
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  padding: 0;
+  color: var(--muted);
+}
+
+fieldset label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  width: 20px;
+  min-height: 20px;
+  accent-color: var(--accent);
+}
+
+select,
+textarea {
+  min-height: 44px;
+  padding: 8px 12px;
+  font: inherit;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+}
+
+.cost {
+  min-height: 1.5em;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.notice {
+  min-height: 1.5em;
+  margin-bottom: 8px;
+}
+
+.error {
+  color: var(--danger);
+}
+
+/* Lỗi dính trên đầu, vì nút vừa bấm có thể nằm xa phía dưới. */
+.notice.error {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 8px 0;
+  background: var(--page);
+}
+
+.more {
+  display: grid;
+  gap: 8px;
+}
+
+/* Dính ở trên, để đang đọc dưới xa vẫn thấy có tweet mới. */
+.fresh {
+  position: sticky;
+  top: 8px;
+  z-index: 1;
+  justify-self: center;
+}
+
+.fresh:empty {
+  display: contents;
+}
+
+.tweets li,
+.people li {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.people small {
+  display: block;
+}
+
+.text {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+dialog {
+  width: min(480px, calc(100% - 32px));
+  margin: auto;
+  padding: 20px;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 50%);
+}

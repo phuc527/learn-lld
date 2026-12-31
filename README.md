@@ -30,7 +30,7 @@ Thứ tự giữ đúng như danh sách của neetcode.io. Ngày nào có link l
 | [3](day-03-in-memory-file-system) | Design an In-Memory File System                 | Goldman Sachs | Composite, xử lý đường dẫn            |
 | [4](day-04-music-player)          | Design a Music Player                           | Microsoft     | State, Strategy cho shuffle và repeat |
 | [5](day-05-stack)                 | Design a Stack Class                            | TikTok        | Generics, min-stack, thread safety    |
-| 6                                 | Design Twitter                                  | Okta          | Fan-out, gộp feed bằng heap           |
+| [6](day-06-twitter)               | Design Twitter                                  | Okta          | Fan-out, gộp feed bằng heap           |
 | 7                                 | Design a Lazy Array with Cached Transformations | Databricks    | Lazy evaluation, memoize              |
 
 ### Tuần 2
