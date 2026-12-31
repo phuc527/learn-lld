@@ -1,0 +1,145 @@
+.panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding: 16px;
+  background: var(--surface);
+  border-radius: 8px;
+}
+
+.panel + .panel {
+  margin-top: 16px;
+}
+
+.panel > p {
+  max-width: 70ch;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+h3 small {
+  font-weight: 400;
+}
+
+fieldset {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  float: left;
+  margin-right: 4px;
+  color: var(--muted);
+}
+
+fieldset label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+fieldset input {
+  width: 20px;
+  min-height: 20px;
+  accent-color: var(--accent);
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 8px 12px;
+  font: inherit;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+}
+
+.commands,
+.race {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: end;
+}
+
+.push {
+  display: grid;
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 12px;
+}
+
+.push label {
+  grid-column: 1 / -1;
+}
+
+.race label {
+  display: grid;
+  flex: 1 1 120px;
+  gap: 4px;
+  max-width: 200px;
+}
+
+.outcome {
+  display: grid;
+  gap: 12px;
+}
+
+/* Giữ chỗ cho một dòng, để stack không nhảy khi có thông báo. */
+.notice {
+  min-height: 1.5em;
+  overflow-wrap: anywhere;
+}
+
+.error {
+  color: var(--danger);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.column {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.column h3 small {
+  display: block;
+}
+
+.cells {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+/* Hẹp quá thì nhãn xuống dòng dưới, để số dài không bị ngắt giữa chừng. */
+.cells li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  justify-content: space-between;
+  min-height: 36px;
+  padding: 5px 8px;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.cells li + li {
+  border-top: 1px solid var(--line);
+}
+
+.cells .top {
+  color: var(--accent);
+  font-weight: 600;
+}

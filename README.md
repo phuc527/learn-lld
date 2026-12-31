@@ -29,7 +29,7 @@ Thứ tự giữ đúng như danh sách của neetcode.io. Ngày nào có link l
 | [2](day-02-job-retry-api)         | Review a Job Submission and Retry API           | Apple         | Review code, idempotency, backoff     |
 | [3](day-03-in-memory-file-system) | Design an In-Memory File System                 | Goldman Sachs | Composite, xử lý đường dẫn            |
 | [4](day-04-music-player)          | Design a Music Player                           | Microsoft     | State, Strategy cho shuffle và repeat |
-| 5                                 | Design a Stack Class                            | TikTok        | Generics, min-stack, thread safety    |
+| [5](day-05-stack)                 | Design a Stack Class                            | TikTok        | Generics, min-stack, thread safety    |
 | 6                                 | Design Twitter                                  | Okta          | Fan-out, gộp feed bằng heap           |
 | 7                                 | Design a Lazy Array with Cached Transformations | Databricks    | Lazy evaluation, memoize              |
 
