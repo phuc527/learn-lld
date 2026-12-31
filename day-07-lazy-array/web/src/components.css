@@ -1,0 +1,128 @@
+/* Chừa chỗ cho thanh kết quả dính ở đầu màn hình, để nó không che ô đang chọn. */
+html {
+  scroll-padding-top: 112px;
+}
+
+/* Màn hình hẹp thì lỗi dài chiếm nhiều dòng hơn. */
+@media (max-width: 639px) {
+  html {
+    scroll-padding-top: 176px;
+  }
+}
+
+h3 {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+input,
+select {
+  min-height: 44px;
+  padding: 0 10px;
+  font: inherit;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+}
+
+label {
+  font-weight: 600;
+}
+
+.error {
+  color: var(--danger);
+}
+
+.source {
+  display: grid;
+  gap: 8px;
+}
+
+.summary {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  min-height: 72px;
+  margin: 16px 0;
+  padding: 10px 0;
+  background: var(--page);
+  border-bottom: 1px solid var(--line);
+}
+
+.arrays {
+  display: grid;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.array {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.cells {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(max(48px, var(--cell)), 1fr));
+  gap: 8px;
+}
+
+.cell {
+  display: grid;
+  width: 100%;
+  min-height: 52px;
+  padding: 2px 0;
+  place-items: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.cell small {
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+/* Dấu "?" và viền đứt cùng báo ô chưa tính, không chỉ dựa vào màu. */
+.unknown {
+  color: var(--muted);
+  background: none;
+  border: 1px dashed var(--muted);
+}
+
+.commands,
+.commands form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.commands {
+  gap: 12px 24px;
+}
+
+/* Giữ chữ "k" và ô nhập của nó trên cùng một dòng. */
+.k {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.commands input {
+  width: 88px;
+}
+
+@media (min-width: 640px) {
+  .source {
+    grid-template-columns: 1fr auto;
+  }
+
+  .source label {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,95 @@
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#eef1ee, #141a17);
+  --surface: light-dark(#ffffff, #1e2622);
+  --line: light-dark(#cfd8d2, #37433d);
+  --text: light-dark(#18231d, #e8eeea);
+  --muted: light-dark(#53635a, #a3b3aa);
+  --accent: light-dark(#17603f, #7fd3a8);
+  --danger: light-dark(#a32020, #ff9c94);
+  font-family: system-ui, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--page);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+header p,
+small,
+.empty {
+  color: var(--muted);
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 1.125rem;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+
+/* Chỉ mờ đi khi chờ lâu, để thao tác nhanh không bị nháy. */
+[aria-busy="true"] {
+  opacity: 0.6;
+  transition: opacity 0s 300ms;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+input {
+  width: 100%;
+}
+
+button {
+  min-height: 44px;
+  padding: 0 14px;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent);
+}
+
+[aria-disabled="true"] {
+  opacity: 0.55;
+  transition: opacity 0s 300ms;
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
