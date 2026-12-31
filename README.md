@@ -23,15 +23,15 @@ Thứ tự giữ đúng như danh sách của neetcode.io. Ngày nào có link l
 
 ### Tuần 1
 
-| Ngày                      | Bài                                             | Công ty       | Trọng tâm                             |
-| ------------------------- | ----------------------------------------------- | ------------- | ------------------------------------- |
-| [1](day-01-food-ordering) | Design a Food Ordering and Delivery System      | BookMyShow    | State machine, Strategy, Observer     |
-| [2](day-02-job-retry-api) | Review a Job Submission and Retry API           | Apple         | Review code, idempotency, backoff     |
-| 3                         | Design an In-Memory File System                 | Goldman Sachs | Composite, xử lý đường dẫn            |
-| 4                         | Design a Music Player                           | Microsoft     | State, Strategy cho shuffle và repeat |
-| 5                         | Design a Stack Class                            | TikTok        | Generics, min-stack, thread safety    |
-| 6                         | Design Twitter                                  | Okta          | Fan-out, gộp feed bằng heap           |
-| 7                         | Design a Lazy Array with Cached Transformations | Databricks    | Lazy evaluation, memoize              |
+| Ngày                              | Bài                                             | Công ty       | Trọng tâm                             |
+| --------------------------------- | ----------------------------------------------- | ------------- | ------------------------------------- |
+| [1](day-01-food-ordering)         | Design a Food Ordering and Delivery System      | BookMyShow    | State machine, Strategy, Observer     |
+| [2](day-02-job-retry-api)         | Review a Job Submission and Retry API           | Apple         | Review code, idempotency, backoff     |
+| [3](day-03-in-memory-file-system) | Design an In-Memory File System                 | Goldman Sachs | Composite, xử lý đường dẫn            |
+| 4                                 | Design a Music Player                           | Microsoft     | State, Strategy cho shuffle và repeat |
+| 5                                 | Design a Stack Class                            | TikTok        | Generics, min-stack, thread safety    |
+| 6                                 | Design Twitter                                  | Okta          | Fan-out, gộp feed bằng heap           |
+| 7                                 | Design a Lazy Array with Cached Transformations | Databricks    | Lazy evaluation, memoize              |
 
 ### Tuần 2
 
